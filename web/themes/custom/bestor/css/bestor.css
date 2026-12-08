@@ -3,6 +3,16 @@
   font-size: 18px;
 }
 
+/* FIX: the main menu must not shrink below its items, or it overflows to the
+   left over the search group and data analysis button; the search shrinks instead */
+.c-page-header__inner .menu--main {
+  flex-shrink: 0;
+}
+
+.c-page-header__inner .menu--main > .menu > .menu__item {
+  white-space: nowrap;
+}
+
 /* FIX: tab content is wrapped */
 .c-tabs__tab__content .view-content{
   padding-block-start: 34px;
