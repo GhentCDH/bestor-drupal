@@ -85,12 +85,12 @@ display:
           view_mode: card_horizontal
         date_past_upcoming:
           id: date_past_upcoming
-          table: views
-          field: date_past_upcoming
+          table: node__field_time_period
+          field: field_time_period_past_upcoming
           relationship: none
           group_type: group
           admin_label: ''
-          plugin_id: date_past_upcoming
+          plugin_id: past_upcoming
           label: ''
           exclude: true
           alter:
@@ -132,10 +132,8 @@ display:
           hide_empty: false
           empty_zero: false
           hide_alter_empty: true
-          datetime_field_machinename: field_time_period
-          use_end_date: 1
-          label_past: Past
           label_upcoming: Upcoming
+          label_past: Past
         field_time_period:
           id: field_time_period
           table: node__field_time_period
@@ -343,6 +341,7 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
+        - timezone
         - url.query_args
         - 'user.node_grants:view'
         - user.permissions
@@ -526,6 +525,7 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
+        - timezone
         - url
         - url.query_args
         - 'user.node_grants:view'
@@ -786,6 +786,7 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
+        - timezone
         - url
         - url.query_args
         - 'user.node_grants:view'
@@ -815,6 +816,7 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
+        - timezone
         - url.query_args
         - 'user.node_grants:view'
         - user.permissions
@@ -961,6 +963,7 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
+        - timezone
         - url.query_args
         - 'user.node_grants:view'
         - user.permissions
@@ -988,14 +991,12 @@ display:
       sorts:
         date_past_upcoming_sort:
           id: date_past_upcoming_sort
-          table: views
-          field: date_past_upcoming_sort
+          table: node__field_time_period
+          field: field_time_period_past_upcoming
           relationship: none
           group_type: group
           admin_label: ''
-          plugin_id: date_past_upcoming_sort
-          datetime_field_machinename: field_time_period
-          use_end_date: 1
+          plugin_id: past_upcoming
         field_time_period_end_value:
           id: field_time_period_end_value
           table: node__field_time_period
@@ -1169,6 +1170,7 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
+        - timezone
         - url.query_args
         - 'user.node_grants:view'
         - user.permissions
@@ -1223,6 +1225,7 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
+        - timezone
         - url.query_args
         - 'user.node_grants:view'
         - user.permissions
