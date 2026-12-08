@@ -598,6 +598,7 @@ display:
                   is_secondary: false
                   hide_label: false
                   field_classes: ''
+                  no_reset: false
               facets_rn_relation_type_id__int:
                 plugin_id: default
                 advanced:
@@ -610,6 +611,7 @@ display:
                   is_secondary: false
                   hide_label: false
                   field_classes: ''
+                  no_reset: false
               search_api_range_filter:
                 plugin_id: default
                 advanced:
@@ -622,6 +624,7 @@ display:
                   is_secondary: false
                   hide_label: false
                   field_classes: ''
+                  no_reset: false
       access:
         type: none
         options: {  }

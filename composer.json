@@ -61,7 +61,7 @@
         "drupal/field_group": "^4.0",
         "drupal/focal_point": "^2.1",
         "drupal/footnotes": "^4.0@beta",
-        "drupal/geofield": "^1.61",
+        "drupal/geofield": "^10.3",
         "drupal/honeypot": "^2.2",
         "drupal/inline_entity_form": "^3.0@RC",
         "drupal/klaro": "^3.0",

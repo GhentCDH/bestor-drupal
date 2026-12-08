@@ -8,8 +8,6 @@ display:
         facets_tax_author__int:
           expose:
             label: Auteur
-        facets_content_type__str:
-          expose: {  }
         search_api_range_filter:
           expose:
             label: Période

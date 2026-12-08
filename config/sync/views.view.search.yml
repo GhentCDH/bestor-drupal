@@ -150,6 +150,7 @@ display:
                   collapsible_disable_automatic_open: false
                   is_secondary: false
                   hide_label: true
+                  no_reset: false
       access:
         type: none
         options: {  }
