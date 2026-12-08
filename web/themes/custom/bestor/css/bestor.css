@@ -404,7 +404,7 @@
   display: none;
 }
 
-@media screen and (max-width: 61.1875em) {
+@media screen and (width < 61.25em) {
   .c-page-intro__search .c-header-data-analysis-link--labelled .c-header-data-analysis-link__chevron {
     display: block;
     width: .875rem;

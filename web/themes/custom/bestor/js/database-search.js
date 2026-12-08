@@ -199,7 +199,7 @@
   Drupal.behaviors.databaseFiltersToggle = {
     attach(context) {
       once('filters-toggle', '.database-filters-toggle', context).forEach(details => {
-        const mq = window.matchMedia('(max-width: 61.25em)');
+        const mq = window.matchMedia('(width < 61.25em)');
         const sync = () => { details.open = !mq.matches; };
         sync();
         mq.addEventListener('change', sync);
